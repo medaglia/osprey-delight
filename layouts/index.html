@@ -5,12 +5,13 @@
     {{ partial "body-top" . }}
     <main>
       {{ range $i, $m := .Site.Menus.main -}}
-          {{ $partial := printf "partials/sections/%s.html" $m.Identifier }}
+          {{ $partial := printf "sections/%s.html" $m.Identifier }}
           {{ $page := $m.Page }}
           {{ if not $page -}}
             {{ $page = $.Site.GetPage $m.Identifier }}
           {{- end }}
-          {{ if templates.Exists $partial }}
+          {{ $template_path := printf "_partials/%s" $partial }}
+          {{ if templates.Exists $template_path }}
             <section class="{{ .Identifier }}" id="{{ replace (replace .URL "/" "") "#" "" }}">
             {{ partial $partial $page }}
             </section>

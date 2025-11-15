@@ -1,6 +1,6 @@
 # Customizing
 
-Osprey Delight makes heavy use of various Hugo features, e.g. [modules](https://gohugo.io/hugo-modules/). It directly benefits from Hugo's virtual file system and [directory structure](https://gohugo.io/getting-started/directory-structure/), [partials](https://gohugo.io/templates/partials/), as well as using the awesome [Hugo Pipes](https://gohugo.io/hugo-pipes/) whenever it makes sense.
+Osprey Delight makes heavy use of various Hugo features, e.g. [modules](https://gohugo.io/hugo-modules/). It directly benefits from Hugo's virtual file system and [directory structure](https://gohugo.io/getting-started/directory-structure/), as well as using the awesome [Hugo Pipes](https://gohugo.io/hugo-pipes/) whenever it makes sense.
 
 This also means that you normally do not need to maintain a separate fork due to the wide availability of customization options.
 
@@ -59,14 +59,14 @@ Menu:
 
 This will create a section with name "Music" in the nav bar and renders the content of `content/music.md` given by the identifier.
 
-If you need further styling of this section you can place a `music.html` partial in `layouts/partials/sections` (e.g. by using the `default.html` in the same folder as starting point).
+If you need further styling of this section you can place a `music.html` partial in `layouts/_partials/sections` (e.g. by using the `default.html` in the same folder as starting point).
 
 The weight determines the position on the page as well as in the nav bar.
 
 ### Advanced: Extend the head
 
 In case you want to load custom HTML for additional scripts etc. inside the page's `head`: 
-Place a file named `head-extended.html` in your `layouts/partials/` folder (create the directories if needed). 
+Place a file named `head-extended.html` in your `layouts/_partials/` folder (create the directories if needed). 
 
 This file can e.g. contain additional `<script>` or `<link>` tags.
 
